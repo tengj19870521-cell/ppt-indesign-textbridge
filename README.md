@@ -31,3 +31,8 @@ Requires Microsoft PowerPoint and InDesign on Windows. WPS and Mac are not suppo
 - Source code in src/TextBridge.cs and engine.jsxinc
 
 作者 Author: Avery · AI设计派 https://aishejipai.pages.dev
+
+
+## Related repository / 相关仓库
+
+- [Vehicle Path CN / 车辆轨迹CN](https://github.com/tengj19870521-cell/vehicle-path-cn) — SketchUp vehicle swept path analysis for fire truck and car turning / SketchUp 消防车与小客车转弯扫掠分析插件
